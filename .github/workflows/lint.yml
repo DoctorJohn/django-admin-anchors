@@ -27,5 +27,5 @@ jobs:
 
       - name: Lint
         run: |
-          uv run ruff check admin_anchors tests
-          uv run ruff format --diff admin_anchors tests
+          uv run ruff check .
+          uv run ruff format --diff .
